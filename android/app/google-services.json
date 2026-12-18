@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939179688551",
+    "project_id": "kavach2w",
+    "storage_bucket": "kavach2w.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939179688551:android:cc7daeb904ae7bf1350ac2",
+        "android_client_info": {
+          "package_name": "com.example.kavach2w"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcUWRVWD8L9WtDkjWal0k1sBo1zHryaNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
